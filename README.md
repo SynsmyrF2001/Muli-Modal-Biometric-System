@@ -292,12 +292,3 @@ This is a class project, but suggestions and improvements are welcome!
 Developed for Computer Architecture and Organization class project.
 
 ---
-
-## Resume-Ready Summary
-
-**Multi-Mode Biometric Monitoring System** - Engineered a real-time heart rate and pulse oximeter system on Arduino UNO with 3 operational modes (heart rate, SpO2, temperature), achieving <2KB RAM footprint despite 133% initial memory overflow through aggressive buffer optimization (reduced from 400 bytes to 32 bytes) and strategic library management. Integrated MAX30102 optical sensor with I2C LCD display and IR remote control, processing 400Hz sensor data streams while maintaining <200ms pulse detection latency. Debugged and resolved 5+ critical compilation errors including type mismatches, memory segfaults, and SRAM exhaustion by implementing local buffer allocation, reducing averaging arrays by 50%, and optimizing data structures—cutting dynamic memory usage from 2738 bytes to 1800 bytes (12% under AVR limit).
-
----
-
-**Note**: For best results, attach the sensor to your finger using a rubber band or similar device to maintain consistent pressure. Human-applied pressure varies and can affect sensor readings.
-
