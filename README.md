@@ -44,13 +44,7 @@ A comprehensive Arduino-based biometric monitoring system developed for Computer
 - **Buzzer** (for audio feedback)
 - Jumper wires
 - Breadboard (optional)
-
-### Power Distribution
-- **3.3V/5V Split**: Proper power distribution for mixed-voltage components
-- MAX30102: 3.3V or 5V compatible (5V recommended)
-- LCD: 5V
-- IR Receiver: 5V
-- Buzzer: 5V
+- Fast response (<200ms per beat)
 
 ### Connections
 
